@@ -16,8 +16,23 @@ type IconSymbolName = keyof typeof MAPPING;
 const MAPPING = {
   "house.fill": "home",
   "paperplane.fill": "send",
-  "chevron.left.forwardslash.chevron.right": "code",
-  "chevron.right": "chevron-right",
+  "chevron.left.forwardslash.chevron.right": "history",
+  "chevron.right": "settings",
+  "checkmark.circle.fill": "check-circle",
+  "xmark.circle.fill": "cancel",
+  "clock.fill": "access-time",
+  "creditcard.fill": "credit-card",
+  "person.fill": "person",
+  "gear": "settings",
+  "trash.fill": "delete",
+  "arrow.left": "arrow-back",
+  "square.and.arrow.up": "share",
+  "doc.text.fill": "description",
+  "bell.fill": "notifications",
+  "lock.fill": "lock",
+  "key.fill": "vpn-key",
+  "info.circle.fill": "info",
+  "exclamationmark.triangle.fill": "warning",
 } as IconMapping;
 
 /**

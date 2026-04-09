@@ -1,0 +1,22 @@
+# SurePrompt TODO
+
+- [x] Initialize Expo mobile app scaffold
+- [x] Create design.md and todo.md
+- [x] Install Paystack React Native library (react-native-paystack-webview)
+- [x] Install expo-web-browser for in-app payment WebView support
+- [x] Install all supporting Expo payment-related dependencies
+- [x] Generate app logo and update branding (icon.png, splash-icon.png, etc.)
+- [x] Update app.config.ts with SurePrompt branding
+- [x] Update theme colors to match Paystack brand palette
+- [x] Build Home screen with quick pay action and recent transactions
+- [x] Build Make Payment screen with amount/email inputs
+- [x] Build Payment WebView screen with Paystack checkout
+- [x] Build Transaction History screen with FlatList
+- [x] Build Transaction Detail screen (inline in History)
+- [x] Build Settings screen with Paystack public key configuration
+- [x] Implement local transaction storage with AsyncStorage
+- [x] Add Paystack payment hooks and utility modules
+- [x] Add payment success/failure callback handling
+- [x] Configure tab navigation (Home, Pay, History, Settings)
+- [ ] Sync all files to GitHub repository (onestocruzz/Sureprompt)
+- [ ] Save final checkpoint
